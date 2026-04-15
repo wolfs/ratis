@@ -422,6 +422,11 @@
           <configuration>
             <develocity>
               <normalization>
+                <runtimeClassPath>
+                  <ignoredFiles>
+                    <ignoredFile>**/build.properties</ignoredFile>
+                  </ignoredFiles>
+                </runtimeClassPath>
                 <systemProperties>
                   <ignoredKeys>
                     <ignore>ratis.log.dir</ignore>
